@@ -1,0 +1,59 @@
+---
+layout: default
+permalink: /
+title: "Home"
+redirect_from:
+  - /about/
+  - /about.html
+---
+{% assign pubs = site.publications | sort: 'date' | reverse %}
+{% assign talks = site.talks | sort: 'date' | reverse %}
+
+<div class="hero">
+  <img src="{{ '/images/nish.jpg' | relative_url }}" alt="Portrait of Nishchaya K. Mishra" width="220" height="275">
+  <div>
+    <h1>Nishchaya K. Mishra</h1>
+    <p class="role">PhD in Civil Engineering · IIT Gandhinagar</p>
+    <p>I work at the intersection of artificial intelligence, sustainable energy systems, environmental health, and the built environment. My research covers indoor air quality, aerosol dynamics, human exposure assessment, and the energy&ndash;health nexus.</p>
+    <p>I aim to use digital twins and smart sensing to optimize system performance while improving occupant health and well-being, in support of evidence-based decisions for resilient and sustainable communities.</p>
+    <ul class="links">
+      <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+      {% if site.author.googlescholar %}<li><a href="{{ site.author.googlescholar }}">Scholar</a></li>{% endif %}
+      {% if site.author.orcid %}<li><a href="{{ site.author.orcid }}">ORCID</a></li>{% endif %}
+      {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>{% endif %}
+      {% if site.author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a></li>{% endif %}
+      <li><a href="{{ '/cv/' | relative_url }}">CV</a></li>
+    </ul>
+  </div>
+</div>
+
+<section class="block">
+  <h2>Research</h2>
+  <ul class="cards">
+    <li class="card"><strong>Indoor air quality</strong><span>Aerosol dynamics, particulate matter, and human exposure assessment.</span></li>
+    <li class="card"><strong>Reinforcement learning</strong><span>Deep RL agents that balance exposure, energy use, and thermal comfort.</span></li>
+    <li class="card"><strong>Healthy buildings</strong><span>Energy&ndash;health trade-offs, life cycle assessment, and smart sensing.</span></li>
+  </ul>
+  <p class="more"><a href="{{ '/research/' | relative_url }}">Research highlights</a> <a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+</section>
+
+<section class="block">
+  <h2>Recent publications</h2>
+  <ul class="entries">
+    {% for p in pubs limit: 4 %}{% include entry.html item=p %}{% endfor %}
+  </ul>
+  <p class="more"><a href="{{ '/publications/' | relative_url }}">See all →</a></p>
+</section>
+
+<section class="block">
+  <h2>Recent talks</h2>
+  <ul class="entries">
+    {% for t in talks limit: 3 %}{% include entry.html item=t %}{% endfor %}
+  </ul>
+  <p class="more"><a href="{{ '/talks/' | relative_url }}">See all →</a></p>
+</section>
+
+<section class="block">
+  <h2>Teaching &amp; service</h2>
+  <p class="more"><a href="{{ '/teaching/' | relative_url }}">Teaching &amp; mentoring</a> <a href="{{ '/posts/' | relative_url }}">Volunteer &amp; outreach</a></p>
+</section>

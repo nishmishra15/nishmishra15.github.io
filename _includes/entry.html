@@ -1,0 +1,9 @@
+{% assign e = include.item %}
+<li class="entry">
+  <time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y' }}</time>
+  <div>
+    {% if e.paperurl %}<a class="t" href="{{ e.paperurl }}">{{ e.title }}</a>{% else %}<span class="t">{{ e.title }}</span>{% endif %}
+    <span class="m">{% if e.venue and e.collection == 'publications' %}<em>{{ e.venue }}</em>{% elsif e.collection == 'talks' %}{{ e.type }} · {{ e.location }}{% elsif e.collection == 'teaching' %}{{ e.type }} · {{ e.venue }}{% endif %}</span>
+    {% if e.collection == 'teaching' and e.content != '' %}<p class="d">{{ e.content | strip_html | strip }}</p>{% endif %}
+  </div>
+</li>

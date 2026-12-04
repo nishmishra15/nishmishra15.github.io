@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Nishchaya's Homepage"
+title                    : "Nishchaya K. Mishra"
 title_separator          : "-"
 name                     : &name "Nishchaya K Mishra (Nish)"
-description              : &description "personal description"
+description              : &description "PhD in Civil Engineering at IIT Gandhinagar. AI for healthy and sustainable buildings, indoor air quality, and aerosols."
 url                      : https://nishmishra15.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
