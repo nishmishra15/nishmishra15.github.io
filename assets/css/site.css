@@ -89,6 +89,8 @@ section.block h2 { font-size: 1.35rem; margin-bottom: 1rem; }
 .entry time { color: var(--muted); font-size: .88rem; padding-top: .15rem; font-variant-numeric: tabular-nums; }
 .entry .t { font-weight: 600; line-height: 1.4; display: block; }
 .entry .m { color: var(--muted); font-size: .9rem; display: block; margin-top: .15rem; }
+.entry .a { color: var(--muted); font-size: .92rem; display: block; margin-top: .15rem; }
+.me { font-weight: 700; color: var(--text); }
 .entry .d { font-size: .93rem; margin: .4rem 0 0; color: var(--text); }
 
 /* Inner pages */
