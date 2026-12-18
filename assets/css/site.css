@@ -39,8 +39,8 @@ img { max-width: 100%; height: auto; }
 /* Header */
 .site-header { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 5; }
 .site-header .wrap { display: flex; row-gap: 0; align-items: center; justify-content: space-between; gap: 1rem; min-height: 60px; flex-wrap: wrap; }
-.brand { color: var(--text); font-family: var(--serif); font-weight: 700; font-size: 1.1rem; letter-spacing: .01em; }
-.brand small { font: 600 .62rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-left: .6rem; }
+.brand { color: var(--text); font-family: var(--serif); font-weight: 700; font-size: 1.1rem; letter-spacing: .01em; display: flex; flex-direction: column; line-height: 1.2; }
+.brand small { font: 600 .62rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-top: .25rem; }
 .brand:hover { text-decoration: none; }
 .nav { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem .95rem; font-size: .9rem; }
 .nav a { color: var(--muted); padding: .35rem 0; border-bottom: 2px solid transparent; }
