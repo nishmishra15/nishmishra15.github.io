@@ -5,5 +5,6 @@ category: manuscripts
 permalink: /publication/dynamic_optimization
 date: 2024-03-15
 venue: 'Building and Environment'
+authors: "Nishchaya Kumar Mishra, Marina E Vance, Atila Novoselac, Sameer Patel"
 paperurl: 'https://www.sciencedirect.com/science/article/pii/S0360132324001070'
 ---
