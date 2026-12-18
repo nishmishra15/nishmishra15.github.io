@@ -5,5 +5,6 @@ category: manuscripts
 permalink: '/publication/TransferableDRL'
 date: 2026-04-08
 venue: 'Environmental Science: Advances'
+authors: "Nishchaya Kumar Mishra, Sameer Patel"
 paperurl: 'https://pubs.rsc.org/en/content/articlehtml/2026/va/d5va00438a'
 ---
